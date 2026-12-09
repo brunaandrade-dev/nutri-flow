@@ -22,7 +22,7 @@ Projeto de portfólio voltado à prática de desenvolvimento front-end, gerencia
 
 ## Tecnologias
 
-- React 19
+- React
 - TypeScript
 - Vite
 - CSS3
